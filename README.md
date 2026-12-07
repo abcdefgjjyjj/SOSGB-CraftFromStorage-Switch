@@ -1,10 +1,10 @@
-# 牧场物语 来吧！风之繁华集市 · 厨房家仓选材（Switch）
+# 牧场物语 来吧！风之繁华集市 · 厨房仓库选材（Switch）
 
 **STORY OF SEASONS: Grand Bazaar · Cook from House Storage (Nintendo Switch)**
 
 [下载安装包 / Download ZIP](https://github.com/abcdefgjjyjj/SOSGB-CraftFromStorage-Switch/releases/latest/download/CraftFromStorage-Kitchen-Switch-1.5.0.zip) · [Nexus Mods](https://www.nexusmods.com/storyofseasonsgrandbazaar/mods/172) · [English](#english)
 
-在料理台直接使用背包和已解锁家仓里的食材。食谱详情上排显示背包数量，下排显示家仓数量。可以从两处挑选必选和可选配料，批量烹饪时也会合计两处符合条件的库存。
+在料理台直接使用背包和已解锁仓库里的食材。食谱详情上排显示背包数量，下排显示仓库数量。可以从两处挑选必选和可选配料，批量烹饪时也会合计两处符合条件的库存。
 
 **兼容性** · 已在 Nintendo Switch 真机验证。需要 Atmosphère 和游戏 1.5.0（v655360）。本版适用于厨房料理，风车制作暂未支持。
 
@@ -42,6 +42,8 @@ To uninstall, close the game, remove the two files listed below, and restore any
 
 ## 安装文件 / Installed files
 
+[浏览 `atmosphere` 目录 / Browse the `atmosphere` folder](atmosphere/)
+
 ```text
 atmosphere/
 ├── contents/0100DAE01E4C8000/exefs/
@@ -52,9 +54,9 @@ atmosphere/
 
 ## Switch 实机截图 / Switch screenshots
 
-![食谱同时显示背包和家仓库存 / Recipe showing bag and house storage counts](docs/pic/recipe-stock.jpg)
+![食谱同时显示背包和仓库库存 / Recipe showing bag and house storage counts](docs/pic/recipe-stock.jpg)
 
-![在家仓中为可选栏挑选食材 / Choosing ingredients from house storage for an optional slot](docs/pic/ingredient-selection.jpg)
+![在仓库中为可选栏挑选食材 / Choosing ingredients from house storage for an optional slot](docs/pic/ingredient-selection.jpg)
 
 ## 致谢 / Credits
 
