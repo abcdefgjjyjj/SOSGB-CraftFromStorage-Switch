@@ -2,7 +2,7 @@
 
 **STORY OF SEASONS: Grand Bazaar · Cook from House Storage (Nintendo Switch)**
 
-[下载安装包 / Download ZIP](https://github.com/abcdefgjjyjj/SOSGB-CraftFromStorage-Switch/releases/download/v1.0.0/CraftFromStorage-Kitchen-Switch-1.5.0.zip) · [Nexus Mods](https://www.nexusmods.com/storyofseasonsgrandbazaar/mods/172) · [English](#english)
+[下载安装包 / Download ZIP](https://github.com/abcdefgjjyjj/SOSGB-CraftFromStorage-Switch/releases/latest/download/CraftFromStorage-Kitchen-Switch-1.5.0.zip) · [Nexus Mods](https://www.nexusmods.com/storyofseasonsgrandbazaar/mods/172) · [English](#english)
 
 在料理台直接使用背包和已解锁家仓里的食材。食谱详情上排显示背包数量，下排显示家仓数量。可以从两处挑选必选和可选配料，批量烹饪时也会合计两处符合条件的库存。
 
